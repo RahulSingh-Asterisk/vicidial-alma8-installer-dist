@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-DIST_BASE="https://raw.githubusercontent.com/RahulSingh-Asterisk/vicidial-alma8-installer-dist/main"
+DIST_BASE="https://raw.githubusercontent.com/RahulSingh-Asterisk/vicidial-alma8-installer-dist/master"
 TARBALL="vicidial-alma8-installer.tar.gz"
 
 mkdir -p /root/vici-install
